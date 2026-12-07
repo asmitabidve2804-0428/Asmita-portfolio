@@ -33,9 +33,9 @@ export default function Home() {
             <span>Asmita</span>
             <span className="l2">
               <span>Bidve</span>
-              <span className="portrait-c" role="img" aria-label="Portrait placeholder">
+              {/* <span className="portrait-c" role="img" aria-label="Portrait placeholder">
                 PHOTO
-              </span>
+              </span> */}
             </span>
           </h1>
           <div className="hero-row">

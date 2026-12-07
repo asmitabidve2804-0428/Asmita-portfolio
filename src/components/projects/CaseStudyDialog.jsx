@@ -81,6 +81,20 @@ export default function CaseStudyDialog({ project, onClose, lastBtnRef }) {
                   </span>
                 ))}
               </div>
+              
+              {/* Behance button */}
+
+              {project.behance && (
+                <a
+                  className="designed-btn"
+                  href={project.behance}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  View Designed Work
+                  <span aria-hidden="true">↗</span>
+                </a>
+              )}
             </div>
           </div>
         </div>
